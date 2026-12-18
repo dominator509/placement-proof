@@ -1,0 +1,19 @@
+PASS polarity-control-separate-mandatory-and-negative-sentences {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS polarity-mandatory-and-negative-same-sentence-fails-minimum {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS polarity-mandatory-and-negative-same-sentence-passes-both {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS polarity-mandatory-and-negative-same-sentence-violates-negative {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS polarity-negative-first-and-positive-second {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS polarity-disqualifier-of-conjunction-vs-two-requirements {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS implication-nested-applies-when-both-triggers-true {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS implication-nested-outer-guard-inactive {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS implication-unless-exception-is-not-an-unconditional-disqualifier {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS implication-applicants-with-disposition-if-trigger {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS status-control-label-at-start-of-separate-line {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS status-label-mid-paragraph-after-sentence {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS status-quoted-history-does-not-retire-final {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS status-withdrawn-annotation-ordered-after-criterion {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS identity-control-marked-other-section {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS identity-markdown-section-heading-other-student {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS identity-blank-heading-and-name-next-line-other-student {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS identity-bracketed-other-id-with-name {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+18 passed, 0 failed

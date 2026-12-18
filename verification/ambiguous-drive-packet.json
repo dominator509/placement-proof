@@ -1,0 +1,9 @@
+{
+  "case_id": "two-current-placement-policies",
+  "question": "Is Asha eligible?",
+  "documents": [
+    {"id":"PA","title":"Willow Bay final policy","company":"Willow Bay","drive_id":"W-01","text":"Minimum CGPA 7.0."},
+    {"id":"PB","title":"Rook Grove final policy","company":"Rook Grove","drive_id":"R-01","text":"Minimum CGPA 9.0."},
+    {"id":"REC","title":"Official Asha transcript","student":"Asha","text":"CGPA: 8.0."}
+  ]
+}

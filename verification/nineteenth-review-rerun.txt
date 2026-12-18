@@ -1,0 +1,11 @@
+PASS force-control-advisory-front-position {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS force-control-explicit-obligation-is-binding {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS force-negated-need-is-not-binding {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS force-front-position-not-mandatory-is-not-binding {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS force-former-requirement-no-longer-in-force {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS force-outside-eligibility-explicit {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS force-control-boilerplate-advice-independent-of-rejection {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS evidence-control-approved-vs-draft-with-official-correction {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS evidence-control-missing-only-mandatory-fact {"status":200,"decision":"insufficient_info","evidence":["POL","G"]}
+PASS evidence-control-verified-record-stronger-than-unofficial-more-complete {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+10 passed, 0 safe abstentions, 0 hard failures

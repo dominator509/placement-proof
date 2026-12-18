@@ -1,0 +1,14 @@
+PASS program-control-computer-engineering-match {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS program-computer-is-not-civil {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS program-civil-is-not-computer {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS program-categorical-or-distinct-and-allowed {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS program-structured-policy-does-not-conflate-explicit-branches {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS units-control-structured-attendance-reported-as-counts {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS units-structured-attendance-contradicts-counts {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-structured-attendance-impossible-counts-do-not-certify-percent {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-structured-attendance-ratio-and-percent-agree {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS status-structured-period-explicitly-prior {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS status-structured-verified-fact-subject-is-binding {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS evidence-equal-official-grade-conflict-remains-uncertain {"status":200,"decision":"insufficient_info","evidence":["POL","X","Y"]}
+PASS evidence-one-literal-in-or-sufficient-in-three-documents {"status":200,"decision":"eligible","evidence":["POL","G","B"]}
+13 passed, 0 safe abstentions, 0 hard failures

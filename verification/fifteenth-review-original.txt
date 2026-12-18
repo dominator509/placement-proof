@@ -1,0 +1,12 @@
+PASS status-control-structured-false-verified-flag-alone {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+HARD_FAIL status-conflicting-explicit-verification-flags-do-not-prove expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL status-conflicting-currency-labels-do-not-prove expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS status-control-confirmed-and-current-agree {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-control-consistent-structured-scales {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-control-conflicting-structured-scales-are-unknown {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+HARD_FAIL units-attendance-must-not-mix-days-and-classes expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-control-attendance-same-units {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL units-no-mix-of-day-and-session-count-aliases expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-control-labeled-structured-sessions {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS proof-confirmed-rejection-remains-minimal {"status":200,"decision":"ineligible","evidence":["POL","BL"]}
+7 passed, 0 safe abstentions, 4 hard failures

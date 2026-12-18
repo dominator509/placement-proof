@@ -1,0 +1,11 @@
+PASS advisory-control-placement-actor-recommends {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS advisory-control-ranking-only-cannot-exclude {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS advisory-preferred-attribute-does-not-bind {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS advisory-aspirational-target-does-not-bind {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS advisory-good-to-have-not-required {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS binding-control-explicit-attendance-rule {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS scope-control-proven-disqualifier-and-irrelevant-advice {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS proof-control-minimal-current-approved-policy-and-combined-record {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS proof-control-one-linked-official-record-unrelated-status {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS proof-control-missing-required-record-cannot-be-inferred {"status":200,"decision":"insufficient_info","evidence":["POL","G"]}
+10 passed, 0 safe abstentions, 0 hard failures

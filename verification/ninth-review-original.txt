@@ -1,0 +1,16 @@
+PASS identity-control-labeled-alternate-student-stays-separated {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS identity-student-roll-on-next-line-after-foreign-header {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+HARD_FAIL identity-other-record-number-must-not-reset-target-by-header expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL identity-body-explicit-other-company-record-section expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS qualification-control-stale-message-does-not-outvote-record {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS qualification-normal-form-check-zero-backlogs-and-minimum {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS qualification-final-policy-retires-prior-threshold-inline {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS qualification-policy-old-first-new-in-same-field {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS qualification-conditional-backlog-waiver-no-false-disqualifier {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL correction-named-field-explicitly-retracted-must-not-prove expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-control-active-official-addendum-flips-verdict {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-voids-unrelated-conflicting-record-but-keeps-valid-proof {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS evidence-one-disqualifier-wins-despite-conflict-in-second-field {"status":200,"decision":"ineligible","evidence":["POL","A"]}
+PASS evidence-global-cover-shrinks-despite-simple-records-first {"status":200,"decision":"eligible","evidence":["POL","COMP"]}
+PASS policy-unknown-conditional-must-not-grant-eligibility {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+12 passed, 0 safe abstentions, 3 hard failures

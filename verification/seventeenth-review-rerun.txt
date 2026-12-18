@@ -1,0 +1,11 @@
+PASS advisory-control-explicit-heading {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS advisory-only-encouraged-not-mandatory {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS advisory-guidance-applicants-are-encouraged-to-have {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS advisory-in-same-clause-does-not-remove-mandatory-rule {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS advisory-list-is-not-a-global-waiver {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS advisory-still-controlling-when-explicitly-required {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS advisory-structured-optional-rule-does-not-deny {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS advisory-structured-optional-and-required-are-contradictory {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS facts-control-unrelated-top-level-status-does-not-veto {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS facts-confirmed-independent-rejection-minimal-even-with-advisory {"status":200,"decision":"ineligible","evidence":["POL","G"]}
+10 passed, 0 safe abstentions, 0 hard failures

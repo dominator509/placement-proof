@@ -1,0 +1,18 @@
+PASS identity-control-markdown-table {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS identity-underlined-section-heading-is-boundary {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS identity-bracketed-name-heading-is-boundary {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS identity-inline-foreign-id-remarks-not-a-target-fact {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS authority-control-blockquote-history-is-inactive {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS authority-valid-final-title-names-its-obsolete-draft {"status":200,"decision":"eligible","evidence":["NEW","REC"]}
+PASS authority-quoted-historical-threshold-is-not-current {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS status-revocation-with-effective-language {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-control-target-linked-official-corrigendum {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-fact-first-reference-second-still-controls {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS logic-positive-then-negative-with-shared-student-subject {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS logic-control-waiver-clearly-applicable {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS logic-and-also-disqualified-with-waiver {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS logic-ordinary-words-excluded-from-not-a-negative-disposition {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS logic-exclusion-implies-no-eligible-candidate-with-backlogs {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-preceding-threshold-under-two-actual-count {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS minproof-control-four-facts-two-combined-records {"status":200,"decision":"eligible","evidence":["POL","X","Z"]}
+17 passed, 0 failed

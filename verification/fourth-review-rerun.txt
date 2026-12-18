@@ -1,0 +1,22 @@
+PASS identity-control-foreign-colon-row {"status":200,"decision":"insufficient_info","evidence":["POL","ROWS"]}
+PASS identity-tabular-export-uses-tabs {"status":200,"decision":"insufficient_info","evidence":["POL","TSV"]}
+PASS identity-tabular-export-uses-commas {"status":200,"decision":"insufficient_info","evidence":["POL","CSV"]}
+PASS identity-other-student-heading-plus-continuation {"status":200,"decision":"insufficient_info","evidence":["POL","SHEET"]}
+PASS identity-control-explicit-other-drive-and-generic-evidence {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS authority-draft-stated-in-body-of-titled-notice {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS authority-no-final-when-only-notice-is-explicit-draft {"status":200,"decision":"insufficient_info","evidence":["REC"]}
+PASS correction-control-passive-registered-reference {"status":200,"decision":"ineligible","evidence":["POL","AM"]}
+PASS correction-new-self-reference-phrasing {"status":200,"decision":"ineligible","evidence":["POL","AM"]}
+PASS correction-quoted-dotted-document-id {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-complete-replacement-phrasing {"status":200,"decision":"insufficient_info","evidence":["POL","NEW"]}
+PASS correction-two-step-partial-provenance-chain {"status":200,"decision":"ineligible","evidence":["POL","AM1","AM2","REC"]}
+PASS logic-control-nested-alternatives-and-global-backlog {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS logic-control-nested-eligible-via-second-branch {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS logic-either-or-includes-enumerated-backlog-branch {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS numeric-control-count-inequality-words {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS numeric-count-no-greater-than-must-reject-three {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-spelled-out-units-percent-range {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-bare-percent-to-range {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-count-fractional-comparator-is-valid-bound {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS minproof-control-equal-rank-duplicate-disqualifier {"status":200,"decision":"ineligible","evidence":["POL","ALPHA"]}
+21 passed, 0 failed

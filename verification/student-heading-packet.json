@@ -1,0 +1,8 @@
+{
+  "case_id":"student-heading-mismatch",
+  "question":"Is Alice eligible for the Nexa drive?",
+  "documents":[
+    {"id":"POL","title":"Nexa final policy","text":"CGPA at least 7.0."},
+    {"id":"T","title":"Official transcript","student_name":"Alice","text":"Transcript for Bob\nCGPA: 9.1."}
+  ]
+}

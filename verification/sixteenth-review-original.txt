@@ -1,0 +1,12 @@
+PASS status-control-verified-and-current-metadata-agree {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS status-facts-container-current-and-values-container-provisional {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+HARD_FAIL status-document-suffix-conflicts-with-nested-fact-status expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS evidence-conflicting-structured-values-and-prose-abstain {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+HARD_FAIL evidence-invalid-text-and-valid-structured-representations-disagree expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-control-prose-same-unit-hours {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-control-structured-mixed-hour-day-counts {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS evidence-numeric-representation-agrees-across-structured-and-prose {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS evidence-activated-correction-missing-backlogs-cannot-veto-low-current-grade {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS policy-control-accepted-offer-is-distinct-from-backlogs {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+HARD_FAIL policy-advisory-is-not-mandatory expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+8 passed, 0 safe abstentions, 3 hard failures

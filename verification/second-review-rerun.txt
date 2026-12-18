@@ -1,0 +1,21 @@
+PASS identity-control-id-disambiguates {"status":200,"decision":"insufficient_info","evidence":["POL","G1"]}
+PASS identity-same-name-distinct-student-ids-mixed {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS identity-cross-subject-field-in-one-record {"status":200,"decision":"insufficient_info","evidence":["POL","G1"]}
+PASS identity-same-name-distinct-drive-ids {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS authority-unofficial-source-with-neutral-title {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS correction-control-three-hop-chain {"status":200,"decision":"eligible","evidence":["POL","C-2","C-3"]}
+PASS correction-body-is-only-lineage-descriptor {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-named-draft-reference-does-not-block-final {"status":200,"decision":"eligible","evidence":["NEW","REC"]}
+PASS conflict-control-different-same-authority-policies {"status":200,"decision":"insufficient_info","evidence":["POL","ALT"]}
+PASS conflict-equivalent-discrete-operator-bounds {"status":200,"decision":"eligible","evidence":["ALT","REC"]}
+PASS cover-control-renamed-identities-separated {"status":200,"decision":"eligible","evidence":["POL","GR","BK"]}
+PASS cover-case-sensitive-packet-ids-are-distinct {"status":200,"decision":"eligible","evidence":["POL","A","a"]}
+PASS cover-control-global-combination-singular-decimals {"status":200,"decision":"eligible","evidence":["POL","B","G-T"]}
+PASS numeric-control-percent-structured {"status":200,"decision":"eligible","evidence":["POL","ATT"]}
+PASS numeric-multiple-operators-one-field-within-bounds {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS numeric-multiple-operators-one-field-upper-bound {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-multiple-operators-one-field-lower-bound {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-count-enumeration {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS numeric-control-structured-decimal-and-integer {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS numeric-conjoined-eligibility-alternative {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+20 passed, 0 failed

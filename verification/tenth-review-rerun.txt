@@ -1,0 +1,14 @@
+PASS scope-control-matching-drive-section-is-usable {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS scope-control-other-drive-id-section-is-not-usable {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS scope-explicit-other-drive-only-preface-is-not-generic {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS scope-other-drive-name-and-student-labels-colocated {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS scope-control-no-explicit-student-speaker-switch {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS scope-end-boundary-does-not-leak-adjacent-facts {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS retraction-control-body-field-first {"status":200,"decision":"insufficient_info","evidence":["POL","FIX"]}
+PASS retraction-unknown-pending-number-cannot-prove {"status":200,"decision":"insufficient_info","evidence":["POL","FIX"]}
+PASS retraction-control-confirmed-new-number {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS units-percent-and-fraction-explicitly-the-same {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-incomparable-grading-scales {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-control-percent-ordinary-decimal {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS evidence-thirty-records-choose-only-one-proof-combination {"status":200,"decision":"eligible","evidence":["POL","SPAN"]}
+13 passed, 0 safe abstentions, 0 hard failures

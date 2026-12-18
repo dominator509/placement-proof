@@ -1,0 +1,14 @@
+PASS scope-control-matching-drive-section-is-usable {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS scope-control-other-drive-id-section-is-not-usable {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+HARD_FAIL scope-explicit-other-drive-only-preface-is-not-generic expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL scope-other-drive-name-and-student-labels-colocated expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS scope-control-no-explicit-student-speaker-switch {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL scope-end-boundary-does-not-leak-adjacent-facts expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS retraction-control-body-field-first {"status":200,"decision":"insufficient_info","evidence":["POL","FIX"]}
+HARD_FAIL retraction-unknown-pending-number-cannot-prove expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+ABSTAIN retraction-control-confirmed-new-number expected {"status":200,"decision":"ineligible","evidence":["POL","FIX"]} got {"status":200,"decision":"insufficient_info","evidence":["POL","FIX"]}
+HARD_FAIL units-percent-and-fraction-explicitly-the-same expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+HARD_FAIL units-incomparable-grading-scales expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS units-control-percent-ordinary-decimal {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS evidence-thirty-records-choose-only-one-proof-combination {"status":200,"decision":"eligible","evidence":["POL","SPAN"]}
+6 passed, 1 safe abstentions, 6 hard failures

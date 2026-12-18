@@ -1,0 +1,27 @@
+PASS control-final-policy-and-correct-student
+PASS control-explicit-wrong-drive
+PASS control-explicit-correction-flips
+PASS control-equal-authority-conflict
+PASS control-disqualifier-over-unrelated-conflict
+PASS control-minimal-combined-record
+PASS wrong-person-name-in-unrelated-line
+PASS wrong-person-ambiguous-name-prefix
+PASS wrong-drive-other-company-named-in-note
+PASS wrong-drive-only-unrelated-policy
+PASS wrong-drive-incorrect-company-prefix
+PASS wrong-drive-drive-specific-record
+PASS correction-two-hop-chain
+PASS correction-text-ref-alphanumeric
+PASS correction-of-other-student
+PASS correction-not-official
+PASS correction-cascading-status
+PASS conflict-secondary-sources-not-authoritative
+PASS conflict-equivalent-policy-predicates
+PASS conflict-second-pair-smaller-proof
+PASS plain-unverified-note-is-not-a-transcript
+PASS parsing-structured-decimal-fact
+PASS parsing-missing-conjoined-requirement
+PASS parsing-grade-scale-before-threshold
+PASS minimal-evidence-30-docs-late-single-combined
+PASS minimal-evidence-same-packet-combined-first
+26 passed, 0 failed

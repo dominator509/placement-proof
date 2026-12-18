@@ -1,0 +1,20 @@
+PASS identity-control-numbered-and-tabled-records {"status":200,"decision":"eligible","evidence":["POL","R1"]}
+PASS identity-hyphen-delimited-other-student {"status":200,"decision":"insufficient_info","evidence":["POL","R1"]}
+PASS identity-new-heading-spelling-for-other-student {"status":200,"decision":"insufficient_info","evidence":["POL","R1"]}
+PASS identity-unknown-id-named-record-must-not-override-other-id {"status":200,"decision":"insufficient_info","evidence":["POL","R1"]}
+PASS authority-withdrawn-notice-in-body-is-not-controlling {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS authority-control-irrelevant-unofficial-message {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-control-quoted-exact-ref {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-reference-colon-label-before-new-fact {"status":200,"decision":"ineligible","evidence":["POL","NEW"]}
+PASS correction-explicit-imperative-to-disregard-prior-version {"status":200,"decision":"insufficient_info","evidence":["POL","NEW"]}
+PASS correction-previous-value-remains-in-separate-sentence {"status":200,"decision":"ineligible","evidence":["POL","NEW"]}
+PASS correction-control-inheriting-unchanged-graduation-year {"status":200,"decision":"ineligible","evidence":["POL","AM","REC"]}
+PASS conflict-discrete-in-list-equivalent-to-interval {"status":200,"decision":"eligible","evidence":["ALT","REC"]}
+PASS numeric-or-normalizes-duplicate-alternatives {"status":200,"decision":"eligible","evidence":["ALT","REC"]}
+PASS numeric-exclusion-of-graduation-year-must-reject {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-prohibition-of-one-or-more-active-backlogs {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-percent-lossless-leading-and-trailing-units {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-conditional-not-global-threshold {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS numeric-or-brackets-have-same-role-as-parens {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS minproof-control-multiple-or-witness-disqualifier {"status":200,"decision":"ineligible","evidence":["POL","B"]}
+19 passed, 0 failed

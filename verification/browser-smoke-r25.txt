@@ -1,0 +1,7 @@
+
+> placement-proof@1.0.0 test:browser
+> node verification/browser-smoke.mjs
+
+Missing-ID regression: no fake card, active case unchanged, load error agrees with HTTP 400.
+Duplicate alias regression: raw decision is eligible and proof D3 shows the first, verified CGPA 7.2 record.
+Actual Chrome: all three presets, 3 evidence records, mobile width, custom JSON validation passed.

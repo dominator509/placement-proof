@@ -1,0 +1,27 @@
+PASS control-final-policy-and-correct-student
+PASS control-explicit-wrong-drive
+PASS control-explicit-correction-flips
+PASS control-equal-authority-conflict
+PASS control-disqualifier-over-unrelated-conflict
+PASS control-minimal-combined-record
+FAIL wrong-person-name-in-unrelated-line expected {"status":200,"decision":"insufficient_info","evidence":["P1"]} got {"status":200,"decision":"eligible","evidence":["P1","R7"]}
+FAIL wrong-person-ambiguous-name-prefix expected {"status":200,"decision":"insufficient_info","evidence":["P1"]} got {"status":200,"decision":"eligible","evidence":["P1","R8"]}
+FAIL wrong-drive-other-company-named-in-note expected {"status":200,"decision":"ineligible","evidence":["P1","R2"]} got {"status":200,"decision":"insufficient_info","evidence":["P1","P2"]}
+FAIL wrong-drive-only-unrelated-policy expected {"status":200,"decision":"insufficient_info","evidence":["R2"]} got {"status":200,"decision":"eligible","evidence":["R2","P2"]}
+FAIL wrong-drive-incorrect-company-prefix expected {"status":200,"decision":"ineligible","evidence":["P1","R2"]} got {"status":200,"decision":"insufficient_info","evidence":["P1","P2"]}
+FAIL wrong-drive-drive-specific-record expected {"status":200,"decision":"eligible","evidence":["P1","R1"]} got {"status":200,"decision":"insufficient_info","evidence":["P1","R1","R7"]}
+FAIL correction-two-hop-chain expected {"status":200,"decision":"eligible","evidence":["P1","C2"]} got {"status":200,"decision":"ineligible","evidence":["P1","C1"]}
+FAIL correction-text-ref-alphanumeric expected {"status":200,"decision":"ineligible","evidence":["P1","FIX-A"]} got {"status":200,"decision":"eligible","evidence":["P1","R-GRADE"]}
+FAIL correction-of-other-student expected {"status":200,"decision":"eligible","evidence":["P1","R1"]} got {"status":200,"decision":"ineligible","evidence":["P1","C1"]}
+PASS correction-not-official
+PASS correction-cascading-status
+PASS conflict-secondary-sources-not-authoritative
+FAIL conflict-equivalent-policy-predicates expected {"status":200,"decision":"eligible","evidence":["P1","R1"]} got {"status":200,"decision":"insufficient_info","evidence":["P1","P2"]}
+FAIL conflict-second-pair-smaller-proof expected {"status":200,"decision":"insufficient_info","evidence":["P1","R5"]} got {"status":200,"decision":"insufficient_info","evidence":["P1","R1","R2"]}
+FAIL plain-unverified-note-is-not-a-transcript expected {"status":200,"decision":"insufficient_info","evidence":["P1"]} got {"status":200,"decision":"eligible","evidence":["P1","R8"]}
+FAIL parsing-structured-decimal-fact expected {"status":200,"decision":"eligible","evidence":["P1","R8"]} got {"status":200,"decision":"insufficient_info","evidence":["P1"]}
+FAIL parsing-missing-conjoined-requirement expected {"status":200,"decision":"insufficient_info","evidence":["P1"]} got {"status":200,"decision":"eligible","evidence":["P1","R1"]}
+FAIL parsing-grade-scale-before-threshold expected {"status":200,"decision":"eligible","evidence":["P1","R1"]} got {"status":200,"decision":"insufficient_info","evidence":["P1"]}
+FAIL minimal-evidence-30-docs-late-single-combined expected {"status":200,"decision":"eligible","evidence":["PM","Z9"]} got {"status":200,"decision":"eligible","evidence":["PM","X01","Z9"]}
+PASS minimal-evidence-same-packet-combined-first
+10 passed, 16 failed

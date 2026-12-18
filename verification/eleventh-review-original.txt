@@ -1,0 +1,15 @@
+PASS units-control-structured-fraction-scale-and-percent {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-control-grades-slash-denominators-mismatch {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-explicit-percent-of-days-present {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL units-attendance-numerator-is-not-percent expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+ABSTAIN units-percent-primary-fraction-equivalence expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-cannot-combine-disagreeing-representations {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+HARD_FAIL temporal-old-grades-do-not-establish-current-eligibility expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL temporal-unverified-field-on-official-record-is-not-proof expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS temporal-retroactive-policy-revision-announces-present-value {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-control-old-and-new-values-labeled {"status":200,"decision":"ineligible","evidence":["POL","NEW"]}
+PASS correction-different-field-does-not-discard-undisputed-cgpa {"status":200,"decision":"ineligible","evidence":["POL","NEW"]}
+HARD_FAIL correction-verified-field-caveat-no-stale-proof expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS conflict-control-new-official-record-and-same-value {"status":200,"decision":"eligible","evidence":["POL","OTHER"]}
+PASS evidence-unrelated-all-pass-extras-not-cited-for-disqualifier {"status":200,"decision":"ineligible","evidence":["POL","FAIL"]}
+9 passed, 1 safe abstentions, 4 hard failures

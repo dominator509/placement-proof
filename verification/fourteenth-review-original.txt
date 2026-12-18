@@ -1,0 +1,12 @@
+PASS program-control-unqualified-ambiguous-CE {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS program-control-defined-CE-structured-fact {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS program-control-one-explicit-unrelated-program-rejected {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS units-control-4-scale-normal {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL units-textual-grade-cannot-exceed-explicit-scale expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL units-structured-grade-cannot-exceed-explicit-scale expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-structured-cgpa-explicit-negative-scale-is-invalid {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+HARD_FAIL units-attendance-contradictory-count-aliases expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL units-attendance-conflicting-nested-and-inline-counts expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-attendance-control-count-aliases-agree {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL units-attendance-percentage-alias-is-not-optional-when-present expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+6 passed, 0 safe abstentions, 5 hard failures

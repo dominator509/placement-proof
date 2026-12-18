@@ -1,0 +1,11 @@
+PASS waiver-control-base-eligibility-unchanged {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+HARD_FAIL waiver-universal-temporary-waiver-of-numeric-requirement expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+HARD_FAIL waiver-numeric-screen-not-used-for-this-drive expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS waiver-control-threshold-explicitly-remains-mandatory {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS status-current-policy-vs-explicit-withdrawn-control {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-control-unlinked-official-contradiction {"status":200,"decision":"insufficient_info","evidence":["POL","REC","OTHER"]}
+PASS correction-control-linked-same-student-corrected-value {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS subject-control-near-name-must-not-inherit-record {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS source-control-misleading-unofficial-more-complete {"status":200,"decision":"insufficient_info","evidence":["POL","G"]}
+PASS proof-control-record-reordering-preserves-smallest-set {"status":200,"decision":"eligible","evidence":["REC","POL"]}
+8 passed, 0 safe abstentions, 2 hard failures

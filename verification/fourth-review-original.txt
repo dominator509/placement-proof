@@ -1,0 +1,22 @@
+PASS identity-control-foreign-colon-row {"status":200,"decision":"insufficient_info","evidence":["POL","ROWS"]}
+PASS identity-tabular-export-uses-tabs {"status":200,"decision":"insufficient_info","evidence":["POL","TSV"]}
+FAIL identity-tabular-export-uses-commas expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","CSV"]}
+FAIL identity-other-student-heading-plus-continuation expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","SHEET"]}
+PASS identity-control-explicit-other-drive-and-generic-evidence {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS authority-draft-stated-in-body-of-titled-notice {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS authority-no-final-when-only-notice-is-explicit-draft {"status":200,"decision":"insufficient_info","evidence":["REC"]}
+PASS correction-control-passive-registered-reference {"status":200,"decision":"ineligible","evidence":["POL","AM"]}
+FAIL correction-new-self-reference-phrasing expected {"status":200,"decision":"ineligible","evidence":["POL","AM"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL correction-quoted-dotted-document-id expected {"status":200,"decision":"ineligible","evidence":["POL","FIX"]} got {"status":200,"decision":"eligible","evidence":["POL","GR.2"]}
+FAIL correction-complete-replacement-phrasing expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC","NEW"]}
+FAIL correction-two-step-partial-provenance-chain expected {"status":200,"decision":"ineligible","evidence":["POL","AM1","AM2","REC"]} got {"status":200,"decision":"ineligible","evidence":["POL","AM2","REC"]}
+PASS logic-control-nested-alternatives-and-global-backlog {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS logic-control-nested-eligible-via-second-branch {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS logic-either-or-includes-enumerated-backlog-branch {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL numeric-control-count-inequality-words expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+FAIL numeric-count-no-greater-than-must-reject-three expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL numeric-spelled-out-units-percent-range expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL numeric-bare-percent-to-range expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL numeric-count-fractional-comparator-is-valid-bound expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS minproof-control-equal-rank-duplicate-disqualifier {"status":200,"decision":"ineligible","evidence":["POL","ALPHA"]}
+10 passed, 11 failed

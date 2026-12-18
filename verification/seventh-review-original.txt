@@ -1,0 +1,19 @@
+PASS polarity-control-separate-mandatory-and-negative-sentences {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+FAIL polarity-mandatory-and-negative-same-sentence-fails-minimum expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS polarity-mandatory-and-negative-same-sentence-passes-both {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS polarity-mandatory-and-negative-same-sentence-violates-negative {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+FAIL polarity-negative-first-and-positive-second expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS polarity-disqualifier-of-conjunction-vs-two-requirements {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS implication-nested-applies-when-both-triggers-true {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS implication-nested-outer-guard-inactive {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL implication-unless-exception-is-not-an-unconditional-disqualifier expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+FAIL implication-applicants-with-disposition-if-trigger expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS status-control-label-at-start-of-separate-line {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL status-label-mid-paragraph-after-sentence expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL","OLD"]}
+FAIL status-quoted-history-does-not-retire-final expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["REC"]}
+FAIL status-withdrawn-annotation-ordered-after-criterion expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL","OLD"]}
+PASS identity-control-marked-other-section {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+FAIL identity-markdown-section-heading-other-student expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL identity-blank-heading-and-name-next-line-other-student expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL identity-bracketed-other-id-with-name expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+8 passed, 10 failed

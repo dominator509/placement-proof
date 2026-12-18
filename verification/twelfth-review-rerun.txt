@@ -1,0 +1,14 @@
+PASS status-control-structured-historical-fact-excluded {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS status-structured-draft-fact-not-current {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS status-suffix-cgpa-from-prior-term-not-current {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS status-suffix-attendance-from-prior-term-not-current {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS status-verification-pending-reversed-order {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS status-explicit-unofficial-field-inside-official-record {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS status-confirmed-current-value-next-to-labeled-history {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS lineage-control-later-verified-count-restores-field {"status":200,"decision":"ineligible","evidence":["POL","FINAL"]}
+PASS lineage-provisional-correction-cannot-prove-field {"status":200,"decision":"insufficient_info","evidence":["POL","FIX"]}
+PASS lineage-other-subject-ordinary-provisional-does-not-defeat-proof {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-control-denominator-labeled-sessions {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS units-present-versus-scheduled-split-labels {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS proof-confirmed-disqualifier-independent-of-provisional-fact {"status":200,"decision":"ineligible","evidence":["POL","G"]}
+13 passed, 0 safe abstentions, 0 hard failures

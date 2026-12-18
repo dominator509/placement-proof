@@ -1,0 +1,13 @@
+PASS waiver-drive-wide-does-not-block {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS waiver-only-other-intake-not-assumed {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS waiver-unresolved-individual-exemption-is-not-global {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS waiver-ambiguous-attendance-not-needed-to-prove-cgpa-disqualifier {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS waiver-dropped-current-universal-criterion {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS policy-alternate-branch-and-necessary-backlogs {"status":200,"decision":"eligible","evidence":["POL","B"]}
+PASS evidence-control-wide-authority-conflict {"status":200,"decision":"insufficient_info","evidence":["POL","A","B"]}
+HARD_FAIL evidence-authoritative-partial-correction-and-inherited-criterion expected {"status":200,"decision":"eligible","evidence":["POL","REC","FIX"]} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS evidence-final-policy-and-newly-verified-structured-values {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS threshold-between-near-boundaries-outside {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS scope-cross-target-id-no-proof-even-with-same-name {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS source-control-chat-does-not-override-official-disqualifier {"status":200,"decision":"ineligible","evidence":["POL","G"]}
+11 passed, 0 safe abstentions, 1 hard failures

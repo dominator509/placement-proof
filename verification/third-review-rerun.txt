@@ -1,0 +1,20 @@
+PASS identity-control-different-explicit-students {"status":200,"decision":"insufficient_info","evidence":["POL","GRADE"]}
+PASS identity-inline-clause-about-another-student {"status":200,"decision":"insufficient_info","evidence":["POL","BOTH"]}
+PASS identity-table-rows-for-two-students {"status":200,"decision":"insufficient_info","evidence":["POL","TABLE"]}
+PASS identity-authority-control-implicit-general-student-record {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS identity-target-name-and-id-contradict {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS authority-explicitly-not-official-body {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS correction-control-body-replaces-base {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-passive-voice-supersession {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-official-amendment-retains-other-policy-rules {"status":200,"decision":"ineligible","evidence":["POL","AMEND","REC"]}
+PASS correction-full-replacement-does-not-retain-old-omitted-fields {"status":200,"decision":"insufficient_info","evidence":["POL","FIX"]}
+PASS conflict-control-integer-strict-equivalence {"status":200,"decision":"eligible","evidence":["ALT","REC"]}
+PASS conflict-integer-nonnegative-equivalence {"status":200,"decision":"eligible","evidence":["ALT","REC"]}
+PASS minproof-compound-or-one-combined-record {"status":200,"decision":"eligible","evidence":["POL","SUPER"]}
+PASS minproof-or-rejection-requires-both-failures {"status":200,"decision":"ineligible","evidence":["POL","CG","AT"]}
+PASS numeric-parentheses-or-plus-global-mandatory-condition {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-leading-and-follower-comparators-associate-with-field {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS numeric-percent-range {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS numeric-alternative-one-proved-one-missing {"status":200,"decision":"eligible","evidence":["POL","AT"]}
+PASS numeric-alternative-one-disproved-one-missing {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+19 passed, 0 failed

@@ -1,0 +1,18 @@
+PASS identity-control-markdown-table {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS identity-underlined-section-heading-is-boundary {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS identity-bracketed-name-heading-is-boundary {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+FAIL identity-inline-foreign-id-remarks-not-a-target-fact expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS authority-control-blockquote-history-is-inactive {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL authority-valid-final-title-names-its-obsolete-draft expected {"status":200,"decision":"eligible","evidence":["NEW","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["REC"]}
+FAIL authority-quoted-historical-threshold-is-not-current expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+FAIL status-revocation-with-effective-language expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL","OLD"]}
+PASS correction-control-target-linked-official-corrigendum {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+FAIL correction-fact-first-reference-second-still-controls expected {"status":200,"decision":"ineligible","evidence":["POL","FIX"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL logic-positive-then-negative-with-shared-student-subject expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS logic-control-waiver-clearly-applicable {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL logic-and-also-disqualified-with-waiver expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+FAIL logic-ordinary-words-excluded-from-not-a-negative-disposition expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+FAIL logic-exclusion-implies-no-eligible-candidate-with-backlogs expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS numeric-preceding-threshold-under-two-actual-count {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS minproof-control-four-facts-two-combined-records {"status":200,"decision":"eligible","evidence":["POL","X","Z"]}
+8 passed, 9 failed

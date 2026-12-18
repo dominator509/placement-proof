@@ -1,0 +1,20 @@
+FAIL identity-control-numbered-and-tabled-records expected {"status":200,"decision":"eligible","evidence":["POL","R1"]} got {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+FAIL identity-hyphen-delimited-other-student expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","R1"]}
+FAIL identity-new-heading-spelling-for-other-student expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","R1"]}
+PASS identity-unknown-id-named-record-must-not-override-other-id {"status":200,"decision":"insufficient_info","evidence":["POL","R1"]}
+FAIL authority-withdrawn-notice-in-body-is-not-controlling expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"insufficient_info","evidence":["OLD","POL"]}
+PASS authority-control-irrelevant-unofficial-message {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-control-quoted-exact-ref {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+FAIL correction-reference-colon-label-before-new-fact expected {"status":200,"decision":"ineligible","evidence":["POL","NEW"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL correction-explicit-imperative-to-disregard-prior-version expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC","NEW"]}
+FAIL correction-previous-value-remains-in-separate-sentence expected {"status":200,"decision":"ineligible","evidence":["POL","NEW"]} got {"status":200,"decision":"insufficient_info","evidence":["POL","NEW"]}
+PASS correction-control-inheriting-unchanged-graduation-year {"status":200,"decision":"ineligible","evidence":["POL","AM","REC"]}
+FAIL conflict-discrete-in-list-equivalent-to-interval expected {"status":200,"decision":"eligible"} got {"status":200,"decision":"insufficient_info","evidence":["POL","ALT"]}
+PASS numeric-or-normalizes-duplicate-alternatives {"status":200,"decision":"eligible","evidence":["ALT","REC"]}
+FAIL numeric-exclusion-of-graduation-year-must-reject expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+FAIL numeric-prohibition-of-one-or-more-active-backlogs expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS numeric-percent-lossless-leading-and-trailing-units {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+FAIL numeric-conditional-not-global-threshold expected {"status":200,"decision":"eligible","evidence":["POL","REC"]} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+FAIL numeric-or-brackets-have-same-role-as-parens expected {"status":200,"decision":"ineligible","evidence":["POL","REC"]} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS minproof-control-multiple-or-witness-disqualifier {"status":200,"decision":"ineligible","evidence":["POL","B"]}
+7 passed, 12 failed

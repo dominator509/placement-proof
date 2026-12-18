@@ -1,0 +1,12 @@
+PASS program-control-unqualified-ambiguous-CE {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS program-control-defined-CE-structured-fact {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS program-control-one-explicit-unrelated-program-rejected {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS units-control-4-scale-normal {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-textual-grade-cannot-exceed-explicit-scale {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-structured-grade-cannot-exceed-explicit-scale {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-structured-cgpa-explicit-negative-scale-is-invalid {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-attendance-contradictory-count-aliases {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-attendance-conflicting-nested-and-inline-counts {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+PASS units-attendance-control-count-aliases-agree {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS units-attendance-percentage-alias-is-not-optional-when-present {"status":200,"decision":"insufficient_info","evidence":["POL"]}
+11 passed, 0 safe abstentions, 0 hard failures

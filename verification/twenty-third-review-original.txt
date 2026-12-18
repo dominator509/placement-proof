@@ -1,0 +1,11 @@
+PASS correction-two-hop-source-prefixed-data-is-live {"status":200,"decision":"eligible","evidence":["POL","REC","C2"]}
+PASS correction-exam-cell-attested-new-disqualifier {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-unknown-field-value-after-new-label-cannot-use-stale-source {"status":200,"decision":"insufficient_info","evidence":["POL","FIX"]}
+PASS correction-explicit-foreign-heading-not-an-amendment-of-target-value {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-unofficial-message-cannot-create-official-sibling {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS proof-structured-and-text-both-bind-the-same-policy {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS proof-decision-invariant-to-irrelevant-near-name-and-draft-noise {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS scope-authoritative-conflict-takes-precedence-over-apparent-pass {"status":200,"decision":"insufficient_info","evidence":["POL","X","Y"]}
+PASS eligibility-clear-numeric-ranges-have-inclusive-edges {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS irrelevant-linked-low-priority-falsehood-cannot-defeat-a-proven-failure {"status":200,"decision":"ineligible","evidence":["POL","G"]}
+10 passed, 0 safe abstentions, 0 hard failures

@@ -1,0 +1,18 @@
+PASS identity-control-exact-id-with-labeled-name-and-facts {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS identity-name-heading-must-not-erase-foreign-id {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS identity-space-separated-id-boundary {"status":200,"decision":"insufficient_info","evidence":["POL","REC"]}
+PASS identity-control-foreign-id-row-vs-exact-id {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS authority-control-status-rescinded {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS authority-self-superseded-by-current-policy {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS authority-withdrawal-status-after-title-line {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-control-explicit-old-then-new {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-later-valid-fact-resolves-earlier-invalidated-field {"status":200,"decision":"eligible","evidence":["POL","REC","FIX"]}
+PASS negative-control-plain-disqualification {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS negative-control-plain-disqualification-permitted-side {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS negative-will-be-rejected-must-not-invert-requirement {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS negative-is-not-permitted-must-not-invert-requirement {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS implication-control-if-active-antecedent {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS implication-trailing-when-is-not-unconditional {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS implication-does-not-make-exception-trigger-a-requirement {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS minproof-negative-clause-requires-one-independent-disqualifier {"status":200,"decision":"ineligible","evidence":["POL","B"]}
+17 passed, 0 failed

@@ -1,0 +1,746 @@
+
+> placement-proof@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: published illustrative case: three precise citations
+ok 1 - published illustrative case: three precise citations
+  ---
+  duration_ms: 60.011977
+  type: 'test'
+  ...
+# Subtest: official correction can reverse an answer
+ok 2 - official correction can reverse an answer
+  ---
+  duration_ms: 5.377296
+  type: 'test'
+  ...
+# Subtest: conflicting equally authoritative facts are insufficient
+ok 3 - conflicting equally authoritative facts are insufficient
+  ---
+  duration_ms: 2.220105
+  type: 'test'
+  ...
+# Subtest: proven disqualifier despite missing evidence
+ok 4 - proven disqualifier despite missing evidence
+  ---
+  duration_ms: 1.241802
+  type: 'test'
+  ...
+# Subtest: missing evidence is insufficient
+ok 5 - missing evidence is insufficient
+  ---
+  duration_ms: 1.517901
+  type: 'test'
+  ...
+# Subtest: discard unrelated company and other student records
+ok 6 - discard unrelated company and other student records
+  ---
+  duration_ms: 1.28794
+  type: 'test'
+  ...
+# Subtest: combined grades and backlog record wins over two records
+ok 7 - combined grades and backlog record wins over two records
+  ---
+  duration_ms: 1.204743
+  type: 'test'
+  ...
+# Subtest: proof uses an inclusive minimum and maximum
+ok 8 - proof uses an inclusive minimum and maximum
+  ---
+  duration_ms: 1.191764
+  type: 'test'
+  ...
+# Subtest: does not mistake historical cleared backlogs for active
+ok 9 - does not mistake historical cleared backlogs for active
+  ---
+  duration_ms: 1.093798
+  type: 'test'
+  ...
+# Subtest: supports mapping and integer IDs
+ok 10 - supports mapping and integer IDs
+  ---
+  duration_ms: 1.356333
+  type: 'test'
+  ...
+# Subtest: accepts structured rules and facts
+ok 11 - accepts structured rules and facts
+  ---
+  duration_ms: 1.137738
+  type: 'test'
+  ...
+# Subtest: proof passes the 30-document packet and ignores distractors
+ok 12 - proof passes the 30-document packet and ignores distractors
+  ---
+  duration_ms: 2.197692
+  type: 'test'
+  ...
+# Subtest: bare draft cannot act as governing policy
+ok 13 - bare draft cannot act as governing policy
+  ---
+  duration_ms: 0.415859
+  type: 'test'
+  ...
+# Subtest: normalizes missing controlling policy to insufficient, with a unique evidence ID
+ok 14 - normalizes missing controlling policy to insufficient, with a unique evidence ID
+  ---
+  duration_ms: 0.178347
+  type: 'test'
+  ...
+# Subtest: student with graduation and branch requirements
+ok 15 - student with graduation and branch requirements
+  ---
+  duration_ms: 2.561502
+  type: 'test'
+  ...
+# Subtest: current term GPA is not cumulative GPA
+ok 16 - current term GPA is not cumulative GPA
+  ---
+  duration_ms: 0.466935
+  type: 'test'
+  ...
+# Subtest: class 10 and class 12 numbers are criteria labels, not thresholds
+ok 17 - class 10 and class 12 numbers are criteria labels, not thresholds
+  ---
+  duration_ms: 0.960356
+  type: 'test'
+  ...
+# Subtest: broken correction cannot prove or disprove a known active record
+ok 18 - broken correction cannot prove or disprove a known active record
+  ---
+  duration_ms: 0.687108
+  type: 'test'
+  ...
+# Subtest: correction to one field preserves the same record as witness of its other field
+ok 19 - correction to one field preserves the same record as witness of its other field
+  ---
+  duration_ms: 0.687519
+  type: 'test'
+  ...
+# Subtest: exact student and drive IDs bind records without relying on labels
+ok 20 - exact student and drive IDs bind records without relying on labels
+  ---
+  duration_ms: 0.638102
+  type: 'test'
+  ...
+# Subtest: correction cycles cannot contribute proof
+ok 21 - correction cycles cannot contribute proof
+  ---
+  duration_ms: 0.650788
+  type: 'test'
+  ...
+# Subtest: an identity with two same-name IDs cannot inherit an ID-less official fact when the case selects one
+ok 22 - an identity with two same-name IDs cannot inherit an ID-less official fact when the case selects one
+  ---
+  duration_ms: 0.649405
+  type: 'test'
+  ...
+# Subtest: case-insensitive textual reference is valid only for a unique document ID
+ok 23 - case-insensitive textual reference is valid only for a unique document ID
+  ---
+  duration_ms: 1.183346
+  type: 'test'
+  ...
+# Subtest: official policy correction can replace a same-drive draft while draft alone cannot govern
+ok 24 - official policy correction can replace a same-drive draft while draft alone cannot govern
+  ---
+  duration_ms: 0.49409
+  type: 'test'
+  ...
+# Subtest: single failure cannot disqualify under an OR with a missing alternative
+ok 25 - single failure cannot disqualify under an OR with a missing alternative
+  ---
+  duration_ms: 0.812188
+  type: 'test'
+  ...
+# Subtest: all alternatives failing requires a witness for each
+ok 26 - all alternatives failing requires a witness for each
+  ---
+  duration_ms: 1.16207
+  type: 'test'
+  ...
+# Subtest: an unmodeled OR alternative cannot be treated as a disqualifying conjunction
+ok 27 - an unmodeled OR alternative cannot be treated as a disqualifying conjunction
+  ---
+  duration_ms: 0.61287
+  type: 'test'
+  ...
+# Subtest: ignores another student’s grade and backlog even under an otherwise authoritative title
+ok 28 - ignores another student’s grade and backlog even under an otherwise authoritative title
+  ---
+  duration_ms: 0.577161
+  type: 'test'
+  ...
+# Subtest: inherited amended rule cites both policy documents and the disqualifier
+ok 29 - inherited amended rule cites both policy documents and the disqualifier
+  ---
+  duration_ms: 0.717076
+  type: 'test'
+  ...
+# Subtest: ambiguous omission in a correction to a final policy cannot establish eligibility
+ok 30 - ambiguous omission in a correction to a final policy cannot establish eligibility
+  ---
+  duration_ms: 0.646703
+  type: 'test'
+  ...
+# Subtest: full record replacement cannot use missing fields from ancestors
+ok 31 - full record replacement cannot use missing fields from ancestors
+  ---
+  duration_ms: 0.632539
+  type: 'test'
+  ...
+# Subtest: no stable ID match when the same ID explicitly contradicts the case name
+ok 32 - no stable ID match when the same ID explicitly contradicts the case name
+  ---
+  duration_ms: 0.344511
+  type: 'test'
+  ...
+# Subtest: official transcript metadata must agree with explicit title identity
+ok 33 - official transcript metadata must agree with explicit title identity
+  ---
+  duration_ms: 0.380035
+  type: 'test'
+  ...
+# Subtest: strict left threshold and inclusive right percent are parsed in separate contexts
+ok 34 - strict left threshold and inclusive right percent are parsed in separate contexts
+  ---
+  duration_ms: 1.542112
+  type: 'test'
+  ...
+# Subtest: no policy can extract an eligible cutoff from partial unsupported compound text
+ok 35 - no policy can extract an eligible cutoff from partial unsupported compound text
+  ---
+  duration_ms: 0.626932
+  type: 'test'
+  ...
+# Subtest: CSV blocks with a header isolate ownership and values
+ok 36 - CSV blocks with a header isolate ownership and values
+  ---
+  duration_ms: 1.442739
+  type: 'test'
+  ...
+# Subtest: heading ownership persists across continuation lines and can return to the named target
+ok 37 - heading ownership persists across continuation lines and can return to the named target
+  ---
+  duration_ms: 0.632675
+  type: 'test'
+  ...
+# Subtest: explicit student ID sections cannot silently supply facts to a different known ID
+ok 38 - explicit student ID sections cannot silently supply facts to a different known ID
+  ---
+  duration_ms: 0.496016
+  type: 'test'
+  ...
+# Subtest: two chained partial amendments cite each continuity link
+ok 39 - two chained partial amendments cite each continuity link
+  ---
+  duration_ms: 0.784259
+  type: 'test'
+  ...
+# Subtest: negated upper and lower clauses keep their own comparator meaning
+ok 40 - negated upper and lower clauses keep their own comparator meaning
+  ---
+  duration_ms: 0.573578
+  type: 'test'
+  ...
+# Subtest: whole-record invalidation does not reuse an older attendance fact
+ok 41 - whole-record invalidation does not reuse an older attendance fact
+  ---
+  duration_ms: 11.395065
+  type: 'test'
+  ...
+# Subtest: a forbidden graduation year rejects its value but allows other years
+ok 42 - a forbidden graduation year rejects its value but allows other years
+  ---
+  duration_ms: 1.160076
+  type: 'test'
+  ...
+# Subtest: a disqualification predicate rejects positive backlogs and permits zero
+ok 43 - a disqualification predicate rejects positive backlogs and permits zero
+  ---
+  duration_ms: 1.392125
+  type: 'test'
+  ...
+# Subtest: conditional threshold applies only when the antecedent is proved
+ok 44 - conditional threshold applies only when the antecedent is proved
+  ---
+  duration_ms: 2.204404
+  type: 'test'
+  ...
+# Subtest: a satisfied implication can instead be proved by its consequent
+ok 45 - a satisfied implication can instead be proved by its consequent
+  ---
+  duration_ms: 0.539551
+  type: 'test'
+  ...
+# Subtest: can decline malformed bracket syntax instead of changing requirement meaning
+ok 46 - can decline malformed bracket syntax instead of changing requirement meaning
+  ---
+  duration_ms: 0.245445
+  type: 'test'
+  ...
+# Subtest: equivalent short integer interval and enumeration do not create a policy conflict
+ok 47 - equivalent short integer interval and enumeration do not create a policy conflict
+  ---
+  duration_ms: 0.940386
+  type: 'test'
+  ...
+# Subtest: official correction records with prior and current values cite only current evidence
+ok 48 - official correction records with prior and current values cite only current evidence
+  ---
+  duration_ms: 0.854864
+  type: 'test'
+  ...
+# Subtest: unrecognized negative condition is not silently converted into a positive eligibility rule
+ok 49 - unrecognized negative condition is not silently converted into a positive eligibility rule
+  ---
+  duration_ms: 0.255365
+  type: 'test'
+  ...
+# Subtest: rejected-by wording cannot flip the polarity on either side of a grade floor
+ok 50 - rejected-by wording cannot flip the polarity on either side of a grade floor
+  ---
+  duration_ms: 0.822792
+  type: 'test'
+  ...
+# Subtest: not permitted to participate is a disqualifying disposition, not a positive threshold
+ok 51 - not permitted to participate is a disqualifying disposition, not a positive threshold
+  ---
+  duration_ms: 0.768096
+  type: 'test'
+  ...
+# Subtest: a trailing when condition applies only when its antecedent is true
+ok 52 - a trailing when condition applies only when its antecedent is true
+  ---
+  duration_ms: 1.21579
+  type: 'test'
+  ...
+# Subtest: a later named row cannot erase an explicit contrary ID heading
+ok 53 - a later named row cannot erase an explicit contrary ID heading
+  ---
+  duration_ms: 0.639688
+  type: 'test'
+  ...
+# Subtest: an invalid ID heading does not permit unlabeled evidence from its continuation
+ok 54 - an invalid ID heading does not permit unlabeled evidence from its continuation
+  ---
+  duration_ms: 0.504857
+  type: 'test'
+  ...
+# Subtest: portions of a rejected phrase that cannot be classified never become obligations
+ok 55 - portions of a rejected phrase that cannot be classified never become obligations
+  ---
+  duration_ms: 0.450136
+  type: 'test'
+  ...
+# Subtest: a controlling correction can restore a previously invalidated fact
+ok 56 - a controlling correction can restore a previously invalidated fact
+  ---
+  duration_ms: 0.706884
+  type: 'test'
+  ...
+# Subtest: a retired official student record is not a live fact after a named official successor
+ok 57 - a retired official student record is not a live fact after a named official successor
+  ---
+  duration_ms: 0.586192
+  type: 'test'
+  ...
+# Subtest: mixed polarity coordination keeps two independent requirements in either order
+ok 58 - mixed polarity coordination keeps two independent requirements in either order
+  ---
+  duration_ms: 3.178013
+  type: 'test'
+  ...
+# Subtest: explicit waiver can satisfy a requirement but cannot make an unqualified case pass
+ok 59 - explicit waiver can satisfy a requirement but cannot make an unqualified case pass
+  ---
+  duration_ms: 1.215823
+  type: 'test'
+  ...
+# Subtest: a trailing ineligible-if rule rejects only its triggering cases
+ok 60 - a trailing ineligible-if rule rejects only its triggering cases
+  ---
+  duration_ms: 0.799252
+  type: 'test'
+  ...
+# Subtest: a historical policy excerpt cannot override current status or threshold
+ok 61 - a historical policy excerpt cannot override current status or threshold
+  ---
+  duration_ms: 1.049599
+  type: 'test'
+  ...
+# Subtest: withdrawal annotation after current text prevents its older competing rule from governing
+ok 62 - withdrawal annotation after current text prevents its older competing rule from governing
+  ---
+  duration_ms: 0.519025
+  type: 'test'
+  ...
+# Subtest: marked other-person heading and malformed name boundary both close prior scope
+ok 63 - marked other-person heading and malformed name boundary both close prior scope
+  ---
+  duration_ms: 1.43698
+  type: 'test'
+  ...
+# Subtest: embedded section holder cannot inherit the document’s student ID
+ok 64 - embedded section holder cannot inherit the document’s student ID
+  ---
+  duration_ms: 1.498707
+  type: 'test'
+  ...
+# Subtest: current final title mentioning retirement of a draft is authoritative
+ok 65 - current final title mentioning retirement of a draft is authoritative
+  ---
+  duration_ms: 0.552826
+  type: 'test'
+  ...
+# Subtest: a relative document reference establishes correction lineage without relying on clause order
+ok 66 - a relative document reference establishes correction lineage without relying on clause order
+  ---
+  duration_ms: 0.603805
+  type: 'test'
+  ...
+# Subtest: unresolved replacement cannot silently turn either record into proof
+ok 67 - unresolved replacement cannot silently turn either record into proof
+  ---
+  duration_ms: 0.849302
+  type: 'test'
+  ...
+# Subtest: a waiver scoped to a negative condition does not waive another mandatory threshold
+ok 68 - a waiver scoped to a negative condition does not waive another mandatory threshold
+  ---
+  duration_ms: 0.844015
+  type: 'test'
+  ...
+# Subtest: any active backlog means a positive count and not zero for a denial statement
+ok 69 - any active backlog means a positive count and not zero for a denial statement
+  ---
+  duration_ms: 0.872444
+  type: 'test'
+  ...
+# Subtest: explicit begin-applicant boundaries isolate records with different IDs
+ok 70 - explicit begin-applicant boundaries isolate records with different IDs
+  ---
+  duration_ms: 1.248923
+  type: 'test'
+  ...
+# Subtest: named other-drive heading cannot prove the target drive even with matching student metadata
+ok 71 - named other-drive heading cannot prove the target drive even with matching student metadata
+  ---
+  duration_ms: 0.401046
+  type: 'test'
+  ...
+# Subtest: matching drive-scoped records stay usable
+ok 72 - matching drive-scoped records stay usable
+  ---
+  duration_ms: 0.459557
+  type: 'test'
+  ...
+# Subtest: a named field retraction invalidates that field, not an independent disqualifying field
+ok 73 - a named field retraction invalidates that field, not an independent disqualifying field
+  ---
+  duration_ms: 1.114887
+  type: 'test'
+  ...
+# Subtest: a driveround restriction is scoped even without the word only
+ok 74 - a driveround restriction is scoped even without the word only
+  ---
+  duration_ms: 0.575009
+  type: 'test'
+  ...
+# Subtest: scope terminator with a trailing record identifier closes the default subject
+ok 75 - scope terminator with a trailing record identifier closes the default subject
+  ---
+  duration_ms: 0.447454
+  type: 'test'
+  ...
+# Subtest: an internally conflicting unit statement is not used as evidence
+ok 76 - an internally conflicting unit statement is not used as evidence
+  ---
+  duration_ms: 0.857695
+  type: 'test'
+  ...
+# Subtest: explicitly equivalent fractional attendance is normalized exactly once
+ok 77 - explicitly equivalent fractional attendance is normalized exactly once
+  ---
+  duration_ms: 1.471129
+  type: 'test'
+  ...
+# Subtest: two comparable four-point CGPA values are compared; ten vs four stays unknown
+ok 78 - two comparable four-point CGPA values are compared; ten vs four stays unknown
+  ---
+  duration_ms: 0.869773
+  type: 'test'
+  ...
+# Subtest: an attendance count ratio is not its numerator, and invalid ratios cannot prove attendance
+ok 79 - an attendance count ratio is not its numerator, and invalid ratios cannot prove attendance
+  ---
+  duration_ms: 1.294273
+  type: 'test'
+  ...
+# Subtest: percentage-first and fraction-first readings agree and contradictions abstain
+ok 80 - percentage-first and fraction-first readings agree and contradictions abstain
+  ---
+  duration_ms: 0.671452
+  type: 'test'
+  ...
+# Subtest: a historical GPA or provisional structured fact never proves a current threshold
+ok 81 - a historical GPA or provisional structured fact never proves a current threshold
+  ---
+  duration_ms: 0.679885
+  type: 'test'
+  ...
+# Subtest: a linked office notice can make a field unknown without reporting a replacement number
+ok 82 - a linked office notice can make a field unknown without reporting a replacement number
+  ---
+  duration_ms: 0.609903
+  type: 'test'
+  ...
+# Subtest: a revised minimum still applies at the new cutoff, not as a range or ignored clause
+ok 83 - a revised minimum still applies at the new cutoff, not as a range or ignored clause
+  ---
+  duration_ms: 0.955254
+  type: 'test'
+  ...
+# Subtest: unrecognized fact status is not a positive witness; known current status is
+ok 84 - unrecognized fact status is not a positive witness; known current status is
+  ---
+  duration_ms: 1.032019
+  type: 'test'
+  ...
+# Subtest: prior observation periods remain historical even if structured verification was once official
+ok 85 - prior observation periods remain historical even if structured verification was once official
+  ---
+  duration_ms: 0.622564
+  type: 'test'
+  ...
+# Subtest: verification status binds to a fact regardless of word order or brackets
+ok 86 - verification status binds to a fact regardless of word order or brackets
+  ---
+  duration_ms: 1.140663
+  type: 'test'
+  ...
+# Subtest: a verified current correction restores a provisionally retracted value
+ok 87 - a verified current correction restores a provisionally retracted value
+  ---
+  duration_ms: 0.727909
+  type: 'test'
+  ...
+# Subtest: days present and scheduled days normalize together, not as a raw percent
+ok 88 - days present and scheduled days normalize together, not as a raw percent
+  ---
+  duration_ms: 1.385367
+  type: 'test'
+  ...
+# Subtest: computer engineering and civil engineering stay distinct in prose and explicit branches
+ok 89 - computer engineering and civil engineering stay distinct in prose and explicit branches
+  ---
+  duration_ms: 1.496578
+  type: 'test'
+  ...
+# Subtest: CE by itself is uncertain, but an explicit local expansion can prove its program
+ok 90 - CE by itself is uncertain, but an explicit local expansion can prove its program
+  ---
+  duration_ms: 1.087849
+  type: 'test'
+  ...
+# Subtest: explicit structured percentages cannot overrule disagreeing or impossible raw counts
+ok 91 - explicit structured percentages cannot overrule disagreeing or impossible raw counts
+  ---
+  duration_ms: 1.895616
+  type: 'test'
+  ...
+# Subtest: a contradictory structured representation in an official record cannot be bypassed by its duplicate prose
+ok 92 - a contradictory structured representation in an official record cannot be bypassed by its duplicate prose
+  ---
+  duration_ms: 0.47762
+  type: 'test'
+  ...
+# Subtest: a grade outside the declared scale cannot certify or disqualify on that rule
+ok 93 - a grade outside the declared scale cannot certify or disqualify on that rule
+  ---
+  duration_ms: 0.949155
+  type: 'test'
+  ...
+# Subtest: a nonsensical controlling grade threshold above the stated scale abstains instead of failing the student
+ok 94 - a nonsensical controlling grade threshold above the stated scale abstains instead of failing the student
+  ---
+  duration_ms: 0.383905
+  type: 'test'
+  ...
+# Subtest: named count aliases and alternative number/percentage representations must all agree
+ok 95 - named count aliases and alternative number/percentage representations must all agree
+  ---
+  duration_ms: 1.124045
+  type: 'test'
+  ...
+# Subtest: contradictions crossing structured fact containers are not silently resolved by precedence
+ok 96 - contradictions crossing structured fact containers are not silently resolved by precedence
+  ---
+  duration_ms: 0.549291
+  type: 'test'
+  ...
+# Subtest: verification and period aliases cannot override one another by field order
+ok 97 - verification and period aliases cannot override one another by field order
+  ---
+  duration_ms: 1.031974
+  type: 'test'
+  ...
+# Subtest: explicitly declared count dimensions agree in both structured and prose paths
+ok 98 - explicitly declared count dimensions agree in both structured and prose paths
+  ---
+  duration_ms: 1.442896
+  type: 'test'
+  ...
+# Subtest: a generic alias does not erase explicitly mismatched count units
+ok 99 - a generic alias does not erase explicitly mismatched count units
+  ---
+  duration_ms: 0.438484
+  type: 'test'
+  ...
+# Subtest: two textual attendance ratios cannot disagree even if both have valid domains
+ok 100 - two textual attendance ratios cannot disagree even if both have valid domains
+  ---
+  duration_ms: 0.481917
+  type: 'test'
+  ...
+# Subtest: an advisory threshold is discarded before it can reject an otherwise qualified student
+ok 101 - an advisory threshold is discarded before it can reject an otherwise qualified student
+  ---
+  duration_ms: 1.418185
+  type: 'test'
+  ...
+# Subtest: structured nonbinding criteria do not become obligations
+ok 102 - structured nonbinding criteria do not become obligations
+  ---
+  duration_ms: 0.387402
+  type: 'test'
+  ...
+# Subtest: a contradictory document-level status cannot be bypassed with a verified nested value
+ok 103 - a contradictory document-level status cannot be bypassed with a verified nested value
+  ---
+  duration_ms: 0.411312
+  type: 'test'
+  ...
+# Subtest: invalid prose representation blocks a sibling structured measurement, but a separate confirmed field can disqualify
+ok 104 - invalid prose representation blocks a sibling structured measurement, but a separate confirmed field can disqualify
+  ---
+  duration_ms: 0.941851
+  type: 'test'
+  ...
+# Subtest: actor encouragement and only-encouraged labels do not control the decision
+ok 105 - actor encouragement and only-encouraged labels do not control the decision
+  ---
+  duration_ms: 1.018836
+  type: 'test'
+  ...
+# Subtest: a comma does not let encouragement waive a different mandatory minimum
+ok 106 - a comma does not let encouragement waive a different mandatory minimum
+  ---
+  duration_ms: 0.47553
+  type: 'test'
+  ...
+# Subtest: explicit mandatory language is not softened by an advisory phrase in the same rule
+ok 107 - explicit mandatory language is not softened by an advisory phrase in the same rule
+  ---
+  duration_ms: 0.757219
+  type: 'test'
+  ...
+# Subtest: front-loaded preferences, aspirational targets, and bonus language are advisory
+ok 108 - front-loaded preferences, aspirational targets, and bonus language are advisory
+  ---
+  duration_ms: 1.273399
+  type: 'test'
+  ...
+# Subtest: unknown qualification intent cannot cause a threshold-based rejection
+ok 109 - unknown qualification intent cannot cause a threshold-based rejection
+  ---
+  duration_ms: 0.539245
+  type: 'test'
+  ...
+# Subtest: an explicit mandatory attendance rule still binds next to aspirational language
+ok 110 - an explicit mandatory attendance rule still binds next to aspirational language
+  ---
+  duration_ms: 0.52395
+  type: 'test'
+  ...
+# Subtest: explicit negation of obligation cannot become an ordinary comparator
+ok 111 - explicit negation of obligation cannot become an ordinary comparator
+  ---
+  duration_ms: 1.487996
+  type: 'test'
+  ...
+# Subtest: ambiguous unmodeled conditions on a waiver do not become binding by fallback
+ok 112 - ambiguous unmodeled conditions on a waiver do not become binding by fallback
+  ---
+  duration_ms: 0.979435
+  type: 'test'
+  ...
+# Subtest: no-longer-required language does not remove a separately stated disqualifier
+ok 113 - no-longer-required language does not remove a separately stated disqualifier
+  ---
+  duration_ms: 0.496521
+  type: 'test'
+  ...
+# Subtest: an unconditionally retired criterion does not reject anyone in the current drive
+ok 114 - an unconditionally retired criterion does not reject anyone in the current drive
+  ---
+  duration_ms: 4.283741
+  type: 'test'
+  ...
+# Subtest: unnamed, individual, conditional and future waivers do not establish current drive-wide treatment
+ok 115 - unnamed, individual, conditional and future waivers do not establish current drive-wide treatment
+  ---
+  duration_ms: 1.675575
+  type: 'test'
+  ...
+# Subtest: an attendance cutoff that remains required still rejects a verified shortfall
+ok 116 - an attendance cutoff that remains required still rejects a verified shortfall
+  ---
+  duration_ms: 1.02609
+  type: 'test'
+  ...
+# Subtest: assertion provenance is not a subject name and cannot hide an authoritative correction
+ok 117 - assertion provenance is not a subject name and cannot hide an authoritative correction
+  ---
+  duration_ms: 2.751647
+  type: 'test'
+  ...
+# Subtest: an unparseable correction blocks stale proof of that field but not other fields
+ok 118 - an unparseable correction blocks stale proof of that field but not other fields
+  ---
+  duration_ms: 2.12474
+  type: 'test'
+  ...
+# Subtest: registrar attestations and corrected-figure labels precede field parsing, not ownership
+ok 119 - registrar attestations and corrected-figure labels precede field parsing, not ownership
+  ---
+  duration_ms: 2.531551
+  type: 'test'
+  ...
+# Subtest: an opaque correction preamble does not reinstate a stale field or suppress separate proof
+ok 120 - an opaque correction preamble does not reinstate a stale field or suppress separate proof
+  ---
+  duration_ms: 2.036045
+  type: 'test'
+  ...
+# Subtest: local HTTP contract, safety, static route
+ok 121 - local HTTP contract, safety, static route
+  ---
+  duration_ms: 96.909769
+  type: 'test'
+  ...
+# Subtest: duplicate packet IDs, including aliases, retain the first record without altering response shape
+ok 122 - duplicate packet IDs, including aliases, retain the first record without altering response shape
+  ---
+  duration_ms: 19.827296
+  type: 'test'
+  ...
+1..122
+# tests 122
+# suites 0
+# pass 122
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 506.702547

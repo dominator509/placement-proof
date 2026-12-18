@@ -1,0 +1,12 @@
+PASS correction-provenance-prefix-registrar-verified {"status":200,"decision":"eligible","evidence":["POL","REC","FIX"]}
+PASS correction-provenance-prefix-formally-amended {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+HARD_FAIL correction-provenance-prefix-registrar-confirmed expected {"status":200,"decision":"eligible","evidence":["POL","REC","FIX"]} got {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+HARD_FAIL correction-non-numeric-replacement-prevents-stale-proof expected {"status":200,"decision":"insufficient_info"} got {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-exact-failure-despite-uncertain-sibling {"status":200,"decision":"ineligible","evidence":["POL","FIX"]}
+PASS correction-provenance-colon-with-foreign-student-is-not-target {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS correction-role-unknown-must-not-be-safe-stale-denial {"status":200,"decision":"insufficient_info","evidence":["POL","FIX"]}
+PASS policy-authority-final-over-draft-with-finite-threshold {"status":200,"decision":"eligible","evidence":["POL","REC"]}
+PASS policy-mandatory-rejection-if-other-leg-has-selective-waiver {"status":200,"decision":"ineligible","evidence":["POL","REC"]}
+PASS evidence-citations-exclude-false-better-cover-unverified {"status":200,"decision":"eligible","evidence":["POL","G","B"]}
+PASS evidence-scope-stable-across-packet-order {"status":200,"decision":"eligible","evidence":["REC","POL"]}
+9 passed, 0 safe abstentions, 2 hard failures
